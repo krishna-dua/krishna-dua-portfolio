@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-label="Excel AI Analytics — illustrative cover">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10284A"/><stop offset="1" stop-color="#2463EB"/>
+    </linearGradient>
+    <pattern id="p" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0v46" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="780" fill="url(#g)"/>
+  <rect width="1200" height="780" fill="url(#p)"/>
+  <g fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2.4">
+    <circle cx="960" cy="220" r="130"/>
+    <circle cx="960" cy="220" r="86"/>
+    <path d="M960 90l112 65v130l-112 65-112-65v-130z"/>
+    <path d="M848 155l224 130M960 90v260M848 285l224-130" stroke="rgba(255,255,255,.28)"/>
+  </g>
+  <circle cx="960" cy="220" r="10" fill="#fff"/>
+  <circle cx="736" cy="155" r="7" fill="rgba(255,255,255,.8)"/>
+  <circle cx="1184" cy="285" r="7" fill="rgba(255,255,255,.8)"/>
+  <text x="90" y="520" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="800" fill="#FFFFFF">Excel AI Analytics</text>
+  <text x="92" y="586" font-family="Segoe UI,Arial,sans-serif" font-size="30" fill="rgba(255,255,255,.85)">Illustrative cover — no public screenshot</text>
+  <rect x="92" y="640" width="300" height="52" rx="26" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.5)"/>
+  <text x="242" y="674" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" fill="#fff">Illustrative cover</text>
+</svg>

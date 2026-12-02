@@ -1,0 +1,42 @@
+{
+  "name": "Krishna Dua",
+  "titles": ["Software Engineer", "Full-Stack Developer", "Data Analyst", "AI Automation Engineer"],
+  "positioning": "Building enterprise software, intelligent automation systems, scalable web applications, analytics dashboards and practical digital products.",
+  "location": "Geeta Colony, Delhi – 110031, India",
+  "locationShort": "Delhi, India",
+  "email": "software.developer.krishna@gmail.com",
+  "phone": "+91 7982182408",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/krishna-dua-807771267/",
+    "github": "https://github.com/krishna-dua",
+    "website": "https://krishnaduaprofile.pythonanywhere.com",
+    "erp": "https://goldentreeerp.co.in",
+    "fashion": "https://goldentreefashion.online",
+    "insurance": "https://insurancenoww.com"
+  },
+  "education": [
+    {
+      "degree": "Master of Business Administration (MBA) — Data Analytics",
+      "school": "Delhi University, School of Open Learning (DU SOL)",
+      "period": "2025 – 2027 (pursuing)",
+      "grade": "7.8 CGPA (first year)"
+    },
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "school": "Maharshi Dayanand University (MDU)",
+      "period": "Graduated 2025",
+      "grade": "78.5%"
+    }
+  ],
+  "achievements": [
+    "1st Prize Winner – BCA Hackathon: developed a rapid full-stack software solution under strict time constraints.",
+    "Technical Team Leadership: led development activities, assigned deliverables, managed code reviews, and drove technical execution.",
+    "Production Software Delivery: built and maintained an enterprise ERP containing 150+ features for real business operations."
+  ],
+  "highlights": [
+    "150+ ERP features in production",
+    "1st Prize — BCA Hackathon",
+    "10+ deployed systems & products",
+    "MBA Data Analytics (pursuing)"
+  ]
+}

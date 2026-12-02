@@ -1,0 +1,82 @@
+/* ============================================================
+   Responsive breakpoints — mobile-first intentional design
+   ============================================================ */
+
+/* ---------- ≤ 1024px: laptop ---------- */
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-visual { min-height: 360px; order: -1; }
+  .hero { text-align: left; }
+  .hero .lede { max-width: 100%; }
+  .float-chip.c5 { display: none; }
+  .split { grid-template-columns: 1fr; }
+  .case-layout { grid-template-columns: 1fr; }
+  .case-side { position: static; flex-direction: row; flex-wrap: wrap; }
+  .case-side .card { flex: 1 1 260px; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- ≤ 860px: large tablets / small laptops ---------- */
+@media (max-width: 860px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: inline-flex; }
+  .nav-cta.desktop-only { display: none; }
+}
+
+/* ---------- ≤ 768px: tablet ---------- */
+@media (max-width: 768px) {
+  :root { --header-h: 64px; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .shot-grid { grid-template-columns: 1fr; }
+  .filter-bar { flex-direction: column; align-items: stretch; }
+  .filter-chips { justify-content: flex-start; }
+  .search-box { min-width: 100%; }
+  .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
+  .footer-grid { grid-template-columns: 1fr; gap: 26px; }
+  .float-chip { padding: 7px 12px; font-size: .76rem; }
+  .stat-card { text-align: center; }
+}
+
+/* ---------- ≤ 480px: phones ---------- */
+@media (max-width: 480px) {
+  .brand-role { display: none; }
+  .brand-mark { width: 36px; height: 36px; border-radius: 10px; }
+  .hero-badge { font-size: .72rem; padding: 6px 12px; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; }
+  .hero-highlights { flex-direction: column; gap: 8px; }
+  .hero-visual { min-height: 300px; }
+  .float-chip.c3, .float-chip.c4 { display: none; }
+  .btn { padding: 12px 20px; font-size: .92rem; }
+  .breadcrumb { font-size: .8rem; }
+  .r-job-head { flex-direction: column; }
+  .back-top { right: 12px; bottom: 12px; width: 42px; height: 42px; }
+  .modal-safe { inset: 8px; }
+}
+
+/* ---------- ≥ 1440px: wide desktop ---------- */
+@media (min-width: 1440px) {
+  :root { --container: 1240px; }
+  .hero-visual { min-height: 520px; }
+}
+
+/* ---------- ≥ 1920px ---------- */
+@media (min-width: 1920px) {
+  :root { --container: 1320px; --section-y: 110px; }
+}
+
+/* ---------- Touch targets ---------- */
+@media (hover: none) and (pointer: coarse) {
+  .nav-links a, .footer-links a, .case-toc a { padding-block: 11px; }
+  .chip, .fchip { padding-block: 11px; }
+  a.btn, button { min-height: 44px; }
+}
+
+/* ---------- Horizontal overflow safety ---------- */
+img, canvas, svg, iframe, embed, table { max-width: 100%; }
+body, .section, .card, .proj-card { overflow-wrap: break-word; }

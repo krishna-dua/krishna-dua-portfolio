@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/documents/
+Disallow: /generator/
+
+Sitemap: https://krishna-dua.github.io/krishna-dua-portfolio/sitemap.xml

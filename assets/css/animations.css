@@ -1,0 +1,96 @@
+/* ============================================================
+   Animations: scroll reveals, keyframes, 3D card tilt, hero fx
+   ============================================================ */
+
+/* ---------- Scroll reveal (JS adds .revealed) ---------- */
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.reveal.revealed { opacity: 1; transform: none; }
+.reveal-left { opacity: 0; transform: translateX(-30px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.reveal-right { opacity: 0; transform: translateX(30px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.reveal-left.revealed, .reveal-right.revealed { opacity: 1; transform: none; }
+.reveal-scale { opacity: 0; transform: scale(.94); transition: opacity .6s var(--ease), transform .6s var(--ease); }
+.reveal-scale.revealed { opacity: 1; transform: none; }
+
+/* Stagger via inline --d custom property */
+.reveal[data-d="1"], .reveal-left[data-d="1"] { transition-delay: .08s; }
+.reveal[data-d="2"], .reveal-left[data-d="2"] { transition-delay: .16s; }
+.reveal[data-d="3"], .reveal-left[data-d="3"] { transition-delay: .24s; }
+.reveal[data-d="4"], .reveal-left[data-d="4"] { transition-delay: .32s; }
+.reveal[data-d="5"], .reveal-left[data-d="5"] { transition-delay: .4s; }
+.reveal[data-d="6"], .reveal-left[data-d="6"] { transition-delay: .48s; }
+
+/* ---------- Keyframes ---------- */
+@keyframes float-y { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes float-y-sm { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes pulse-soft { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+@keyframes grid-drift { 0% { background-position: 0 0; } 100% { background-position: 44px 44px; } }
+@keyframes shimmer-line { 0% { transform: translateX(-100%); } 100% { transform: translateX(220%); } }
+
+/* ---------- Hero background grid ---------- */
+.hero-bg {
+  position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0;
+  background-image:
+    linear-gradient(rgba(36, 99, 235, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(36, 99, 235, .055) 1px, transparent 1px);
+  background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 10%, #000 55%, transparent 100%);
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 10%, #000 55%, transparent 100%);
+  animation: grid-drift 9s linear infinite alternate;
+}
+.hero-glow {
+  position: absolute; border-radius: 50%; filter: blur(70px); opacity: .5; pointer-events: none;
+}
+.hero-glow.g1 { width: 380px; height: 380px; background: rgba(36, 99, 235, .22); top: -90px; right: -60px; animation: pulse-soft 8s ease-in-out infinite; }
+.hero-glow.g2 { width: 300px; height: 300px; background: rgba(19, 184, 200, .20); bottom: -60px; left: 4%; animation: pulse-soft 10s ease-in-out infinite 1.2s; }
+
+/* ---------- Floating tech chips (hero) ---------- */
+.float-chip {
+  position: absolute; z-index: 3;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255, 255, 255, .88);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  border: 1px solid var(--border); border-radius: 12px;
+  padding: 9px 15px; font-size: .84rem; font-weight: 700; font-family: var(--font-head);
+  color: var(--navy); box-shadow: var(--shadow-md);
+  animation: float-y 6s ease-in-out infinite;
+  will-change: transform;
+}
+.float-chip i { font-size: 1rem; }
+.float-chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.float-chip.c1 { top: 8%; left: 2%; animation-delay: 0s; }
+.float-chip.c2 { top: 22%; right: 0%; animation-delay: 1.1s; }
+.float-chip.c3 { bottom: 16%; left: 6%; animation-delay: 2.2s; }
+.float-chip.c4 { bottom: 4%; right: 10%; animation-delay: .6s; }
+.float-chip.c5 { top: 2%; right: 24%; animation-delay: 1.7s; }
+
+/* ---------- 3D tilt cards (JS applies rotateX/rotateY) ---------- */
+.tilt-wrap { perspective: 900px; }
+.tilt { transition: transform .18s var(--ease), box-shadow var(--dur) var(--ease); transform-style: preserve-3d; will-change: transform; }
+.tilt:hover { box-shadow: var(--shadow-lg); }
+
+/* ---------- Skill meter (only where meaningful: none by default) ---------- */
+.progress-line { height: 7px; background: var(--surface-2); border-radius: 99px; overflow: hidden; }
+.progress-line span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--primary), var(--accent)); border-radius: 99px; transition: width 1.1s var(--ease); }
+
+/* ---------- Skeleton shimmer for lazy images ---------- */
+.img-skeleton { position: relative; background: var(--surface-2); overflow: hidden; }
+.img-skeleton::after {
+  content: ""; position: absolute; inset: 0; width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.7), transparent);
+  animation: shimmer-line 1.3s linear infinite;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+  .reveal, .reveal-left, .reveal-right, .reveal-scale {
+    opacity: 1 !important; transform: none !important;
+  }
+  .float-chip, .hero-glow, .hero-bg { animation: none !important; }
+}

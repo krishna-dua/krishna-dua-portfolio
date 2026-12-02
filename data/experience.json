@@ -1,0 +1,100 @@
+{
+  "roles": [
+    {
+      "company": "Golden Tree Garments",
+      "role": "Web & Software Developer",
+      "location": "Delhi, India",
+      "period": "2025 – Present",
+      "current": true,
+      "summary": "Own the design, development and operation of the company's digital infrastructure — from the enterprise Office ERP to e-commerce, AI automation and custom hardware integrations.",
+      "stack": ["Django", "Python", "PostgreSQL", "React", "REST APIs", "WebAuthn", "Razorpay", "FCM", "SIMCOM 7600"],
+      "groups": [
+        {
+          "title": "Enterprise Office ERP",
+          "icon": "fa-solid fa-building",
+          "bullets": [
+            "Designed and developed a full-stack ERP platform with 150+ features across Admin, Special Staff, and Staff portals.",
+            "Covers task management, delayed/completed task tracking, attendance, HR, payroll, CRM, billing, inventory, financial records, reporting, customer management and business operations."
+          ]
+        },
+        {
+          "title": "Security & Authentication",
+          "icon": "fa-solid fa-shield-halved",
+          "bullets": [
+            "Implemented multi-layer authentication with biometric/Face Verification and WebAuthn fingerprint support.",
+            "Session controls, device-based login approval and account security workflows."
+          ]
+        },
+        {
+          "title": "HR & Attendance",
+          "icon": "fa-solid fa-user-clock",
+          "bullets": [
+            "Built geotagged attendance with Wi-Fi/network detection.",
+            "Task assignment, performance/effort scoring, leaderboards, salary calculations, payslips and advance-pay workflows."
+          ]
+        },
+        {
+          "title": "Billing & Finance",
+          "icon": "fa-solid fa-receipt",
+          "bullets": [
+            "Developed POS and billing workflows supporting Cash, Card, and COD.",
+            "Refunds, prorated sales calculations and bank reconciliation using UTR/Cheque references."
+          ]
+        },
+        {
+          "title": "E-Commerce & Customer Experience",
+          "icon": "fa-solid fa-cart-shopping",
+          "bullets": [
+            "Delivered the Golden Tree Fashion website and GoldenTree Landing Hub.",
+            "Razorpay integration, inventory fulfillment, coupons, customer dashboard, loyalty rewards and Firebase web push notifications."
+          ]
+        },
+        {
+          "title": "AI & Social Automation",
+          "icon": "fa-solid fa-robot",
+          "bullets": [
+            "Developed a WhatsApp AI Agent and Facebook/Instagram omnichannel automation.",
+            "Customer comments, DMs, lead capture and automated responses."
+          ]
+        },
+        {
+          "title": "Telephony & SIMCOM 7600 Hardware",
+          "icon": "fa-solid fa-tower-broadcast",
+          "bullets": [
+            "Integrated a SIMCOM 7600 hardware board for automated calls/SMS via serial commands.",
+            "Developed Android TTS functionality for vocalizing real-time notifications."
+          ]
+        },
+        {
+          "title": "Barcoding Software & Operations",
+          "icon": "fa-solid fa-barcode",
+          "bullets": [
+            "Engineered custom barcode generation and thermal-printing software.",
+            "Tailored for streamlined warehouse and business operations."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "SAITM",
+      "role": "Full Stack Developer Intern",
+      "location": "Farukh Nagar, India",
+      "period": "Jun 2024 – Sep 2024",
+      "current": false,
+      "summary": "First industry internship — built responsive frontends and Django backends, and learned to optimize real application modules end to end.",
+      "stack": ["Django", "PostgreSQL", "SQLite", "REST APIs", "Responsive UI"],
+      "groups": [
+        {
+          "title": "Core Responsibilities",
+          "icon": "fa-solid fa-list-check",
+          "bullets": [
+            "Architected responsive frontend interfaces and scalable Django backend services.",
+            "PostgreSQL/SQLite database models and ORM integration.",
+            "Implemented REST APIs and secure user authentication.",
+            "Optimized database queries for core application modules."
+          ]
+        }
+      ]
+    }
+  ]
+}

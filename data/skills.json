@@ -1,0 +1,303 @@
+{
+  "categories": [
+    {
+      "key": "languages",
+      "label": "Programming Languages",
+      "icon": "fa-solid fa-code",
+      "items": [
+        {
+          "name": "Python",
+          "icon": "fa-brands fa-python",
+          "color": "navy",
+          "where": "ERP, AI agents, analytics, automation",
+          "tip": "Primary language since the BCA days \u2014 used across every production project.",
+          "si": "python"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "fa-brands fa-js",
+          "color": "amber",
+          "where": "Frontends, WebSockets, dashboards",
+          "tip": "Vanilla JS + React for interactive dashboards, chat and automation UIs.",
+          "si": "javascript"
+        },
+        {
+          "name": "PHP",
+          "icon": "fa-brands fa-php",
+          "color": "navy",
+          "where": "WordPress client development",
+          "tip": "Used for the InsuranceNoww.com WordPress portal customization."
+        },
+        {
+          "name": "Java",
+          "icon": "fa-brands fa-java",
+          "color": "amber",
+          "where": "Swing tools & Android APKs",
+          "tip": "Java Swing utilities and native Android application development.",
+          "si": "openjdk"
+        },
+        {
+          "name": "SQL",
+          "icon": "fa-solid fa-database",
+          "color": "cyan",
+          "where": "All database layers",
+          "tip": "Query design, optimization, financial ledgers and audit trails."
+        }
+      ]
+    },
+    {
+      "key": "frontend",
+      "label": "Frontend Development",
+      "icon": "fa-solid fa-desktop",
+      "items": [
+        {
+          "name": "HTML5",
+          "icon": "fa-brands fa-html5",
+          "color": "amber",
+          "where": "Every project",
+          "si": "html5"
+        },
+        {
+          "name": "CSS3",
+          "icon": "fa-brands fa-css3-alt",
+          "color": "navy",
+          "where": "Responsive design systems",
+          "si": "css3"
+        },
+        {
+          "name": "React.js",
+          "icon": "fa-brands fa-react",
+          "color": "cyan",
+          "where": "KI Inbox workspace UI",
+          "tip": "Used for the omnichannel inbox real-time interface.",
+          "si": "react"
+        }
+      ]
+    },
+    {
+      "key": "backend",
+      "label": "Backend Development",
+      "icon": "fa-solid fa-server",
+      "items": [
+        {
+          "name": "Django",
+          "icon": "fa-brands fa-python",
+          "color": "green",
+          "where": "ERP, SaaS products, portals",
+          "tip": "The backbone of every major system \u2014 ERP, Multi-Portal, Personal Drive, LedgerPro.",
+          "si": "django"
+        },
+        {
+          "name": "REST APIs",
+          "icon": "fa-solid fa-plug",
+          "color": "cyan",
+          "where": "Mobile + web integration"
+        },
+        {
+          "name": "Django Channels",
+          "icon": "fa-solid fa-bolt",
+          "color": "amber",
+          "where": "Real-time chat",
+          "tip": "ASGI/WebSocket layer powering the multi-user chat app."
+        },
+        {
+          "name": "WebSockets",
+          "icon": "fa-solid fa-exchange-alt",
+          "color": "navy",
+          "where": "Full-duplex messaging"
+        }
+      ]
+    },
+    {
+      "key": "databases",
+      "label": "Databases",
+      "icon": "fa-solid fa-database",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "icon": "fa-solid fa-database",
+          "color": "navy",
+          "where": "Production systems",
+          "tip": "Primary production database for ERP, CRM and analytics products.",
+          "si": "postgresql"
+        },
+        {
+          "name": "SQLite",
+          "icon": "fa-solid fa-database",
+          "color": "cyan",
+          "where": "Lightweight deployments",
+          "si": "sqlite"
+        },
+        {
+          "name": "ORM",
+          "icon": "fa-solid fa-layer-group",
+          "color": "green",
+          "where": "Django models everywhere"
+        },
+        {
+          "name": "Financial Ledgers",
+          "icon": "fa-solid fa-book",
+          "color": "amber",
+          "where": "LedgerPro double-entry engine",
+          "tip": "Debit-equals-credit enforced ledger design with audit logs."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "label": "AI & Automation",
+      "icon": "fa-solid fa-robot",
+      "items": [
+        {
+          "name": "AI Agents",
+          "icon": "fa-solid fa-robot",
+          "color": "cyan",
+          "where": "WhatsApp & omnichannel agents",
+          "tip": "Specialized agents for customer messaging, lead routing and support."
+        },
+        {
+          "name": "WhatsApp Automation",
+          "icon": "fa-brands fa-whatsapp",
+          "color": "green",
+          "where": "Business messaging",
+          "si": "whatsapp"
+        },
+        {
+          "name": "FB / IG Automation",
+          "icon": "fa-brands fa-meta",
+          "color": "navy",
+          "where": "Comments, DMs, lead capture",
+          "si": "meta"
+        },
+        {
+          "name": "NLP",
+          "icon": "fa-solid fa-comments",
+          "color": "cyan",
+          "where": "Message understanding"
+        },
+        {
+          "name": "TTS",
+          "icon": "fa-solid fa-volume-high",
+          "color": "amber",
+          "where": "Android voice notifications"
+        }
+      ]
+    },
+    {
+      "key": "analytics",
+      "label": "Data Analytics",
+      "icon": "fa-solid fa-chart-line",
+      "items": [
+        {
+          "name": "Python Analytics",
+          "icon": "fa-brands fa-python",
+          "color": "navy",
+          "where": "Excel AI platform",
+          "si": "pandas"
+        },
+        {
+          "name": "Power BI",
+          "icon": "fa-solid fa-chart-pie",
+          "color": "amber",
+          "where": "Sales dashboard",
+          "tip": "KPI dashboards with slicers, breakdowns and shipment filters."
+        },
+        {
+          "name": "Excel Data Processing",
+          "icon": "fa-solid fa-file-excel",
+          "color": "green",
+          "where": "Cleaning & visualization",
+          "si": "pandas"
+        }
+      ]
+    },
+    {
+      "key": "mobile",
+      "label": "Mobile Development",
+      "icon": "fa-solid fa-mobile-screen",
+      "items": [
+        {
+          "name": "Flutter",
+          "icon": "fa-solid fa-mobile-screen-button",
+          "color": "cyan",
+          "where": "Call CRM field terminal",
+          "si": "flutter"
+        },
+        {
+          "name": "Kivy",
+          "icon": "fa-solid fa-mobile-screen",
+          "color": "navy",
+          "where": "Python mobile apps"
+        },
+        {
+          "name": "Native Android APKs",
+          "icon": "fa-brands fa-android",
+          "color": "green",
+          "where": "TTS notification app",
+          "tip": "APK build for vocalizing real-time ERP notifications.",
+          "si": "android"
+        },
+        {
+          "name": "Java Swing",
+          "icon": "fa-brands fa-java",
+          "color": "amber",
+          "where": "Desktop utilities",
+          "si": "openjdk"
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "label": "Integrations & Tools",
+      "icon": "fa-solid fa-screwdriver-wrench",
+      "items": [
+        {
+          "name": "WordPress",
+          "icon": "fa-brands fa-wordpress",
+          "color": "navy",
+          "where": "InsuranceNoww.com",
+          "si": "wordpress"
+        },
+        {
+          "name": "Razorpay",
+          "icon": "fa-solid fa-credit-card",
+          "color": "cyan",
+          "where": "Payments & checkout",
+          "si": "razorpay"
+        },
+        {
+          "name": "WebAuthn",
+          "icon": "fa-solid fa-fingerprint",
+          "color": "green",
+          "where": "Passwordless login"
+        },
+        {
+          "name": "Biometrics",
+          "icon": "fa-solid fa-user-shield",
+          "color": "amber",
+          "where": "Face verification + fingerprint"
+        },
+        {
+          "name": "Firebase Notifications",
+          "icon": "fa-solid fa-bell",
+          "color": "amber",
+          "where": "Web push (FCM)",
+          "si": "firebase"
+        },
+        {
+          "name": "SIMCOM 7600",
+          "icon": "fa-solid fa-sim-card",
+          "color": "navy",
+          "where": "Automated calls/SMS hardware",
+          "tip": "Serial-command control of a SIMCOM 7600 board for automated telephony."
+        },
+        {
+          "name": "Barcode Engine",
+          "icon": "fa-solid fa-barcode",
+          "color": "cyan",
+          "where": "Thermal printing & warehousing"
+        }
+      ]
+    }
+  ]
+}

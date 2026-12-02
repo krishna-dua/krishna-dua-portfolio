@@ -1,0 +1,288 @@
+{
+  "projects": [
+    {
+      "slug": "goldentree-erp",
+      "title": "GoldenTree ERP",
+      "cat": "ERP & SaaS",
+      "cats": [
+        "erp-saas"
+      ],
+      "status": "In production",
+      "featured": true,
+      "cover": "assets/images/projects/goldentree-erp/00-live-site.jpg",
+      "coverAlt": "GoldenTree ERP live portal (goldentreeerp.co.in)",
+      "desc": "Enterprise Office ERP with 150+ features across Admin, Special Staff and Staff portals \u2014 tasks, attendance, HR, payroll, CRM, billing, inventory, security and automation for real business operations.",
+      "tech": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "REST APIs",
+        "WebAuthn",
+        "Biometrics",
+        "Razorpay",
+        "FCM"
+      ],
+      "live": "https://goldentreeerp.co.in",
+      "screens": 2
+    },
+    {
+      "slug": "ledgerpro",
+      "title": "LedgerPro \u2014 Accounting ERP SaaS",
+      "cat": "ERP & SaaS",
+      "cats": [
+        "erp-saas"
+      ],
+      "status": "In development",
+      "featured": true,
+      "cover": "assets/images/projects/ledgerpro/01-ledgerpro-dashboard.jpg",
+      "coverAlt": "LedgerPro real-time cash vs bank dashboard screenshot",
+      "desc": "Multi-firm accounting platform for the Indian market: double-entry engine enforcing Debit = Credit, real-time cash/bank dashboards, GSTIN party profiles with credit limits and GST/HSN/SAC inventory.",
+      "tech": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Financial Ledgers",
+        "Audit Logs",
+        "GST"
+      ],
+      "screens": 1
+    },
+    {
+      "slug": "multiportal-hr",
+      "title": "Multi-Portal Enterprise HR Platform",
+      "cat": "ERP & SaaS",
+      "cats": [
+        "erp-saas"
+      ],
+      "status": "In production",
+      "featured": true,
+      "cover": "assets/images/projects/multiportal/05-admin-portal-dashboard.jpg",
+      "coverAlt": "Admin Portal centralized dashboard screenshot",
+      "desc": "A unified HR & admin SaaS ecosystem \u2014 Admin, Super User and Employee portals with automated attendance, performance scoring, payroll, leaderboards, macro analytics and DB time travel.",
+      "tech": [
+        "Django",
+        "Python",
+        "PostgreSQL",
+        "Django Templates",
+        "Chart.js",
+        "DB Snapshots"
+      ],
+      "screens": 25
+    },
+    {
+      "slug": "erp-admin",
+      "title": "ERP Admin Landing & Dashboard UI",
+      "cat": "Web Applications",
+      "cats": [
+        "web-apps"
+      ],
+      "status": "Released (2025)",
+      "featured": false,
+      "cover": "assets/images/projects/erp-admin/04-admin-dashboard-charts.jpg",
+      "coverAlt": "ERP admin dashboard with role distribution charts",
+      "desc": "Two-part ERP admin UI series (2025): a metrics-driven landing page and a feature-rich admin dashboard with user, staff and student management, role controls and dark/light themes.",
+      "tech": [
+        "Django",
+        "Python",
+        "Chart.js",
+        "Responsive UI"
+      ],
+      "screens": 7
+    },
+    {
+      "slug": "insurance-noww",
+      "title": "InsuranceNoww.com",
+      "cat": "Web Applications",
+      "cats": [
+        "web-apps"
+      ],
+      "status": "Delivered (client)",
+      "featured": false,
+      "cover": "assets/images/projects/insurance-noww/cover.svg",
+      "coverAlt": "Illustrative cover for InsuranceNoww client portal",
+      "coverIllustration": true,
+      "desc": "Client insurance web portal built on WordPress: online service functionality, policy pipelines, lead acquisition triggers and dynamic CRM/dashboard integration.",
+      "tech": [
+        "WordPress",
+        "PHP",
+        "CRM Integration",
+        "Lead Automation"
+      ],
+      "live": "https://insurancenoww.com",
+      "screens": 0
+    },
+    {
+      "slug": "personal-drive",
+      "title": "Personal Drive",
+      "cat": "Web Applications",
+      "cats": [
+        "web-apps"
+      ],
+      "status": "In production",
+      "featured": true,
+      "cover": "assets/images/projects/personal-drive/03-file-manager.jpg",
+      "coverAlt": "Personal Drive file management interface screenshot",
+      "desc": "Web-based file management platform: secure per-project workspaces, in-browser editing, PIN + expiry share links, upload screening, automatic compression, snapshot recovery of deleted workspaces and a smart 30-day recycle bin.",
+      "tech": [
+        "Django",
+        "Python",
+        "File Compression",
+        "Snapshot Recovery",
+        "Security"
+      ],
+      "screens": 8
+    },
+    {
+      "slug": "chat-app",
+      "title": "Real-Time Multi-User Chat",
+      "cat": "Web Applications",
+      "cats": [
+        "web-apps"
+      ],
+      "status": "Released",
+      "featured": false,
+      "cover": "assets/images/projects/chat-app/cover.svg",
+      "coverAlt": "Illustrative cover for the real-time chat application",
+      "coverIllustration": true,
+      "desc": "Full-duplex chat application with messaging rooms, typing indicators, active participant presence tracking, dynamic room routing and low-latency delivery.",
+      "tech": [
+        "Django Channels",
+        "WebSockets",
+        "Python",
+        "JavaScript"
+      ],
+      "screens": 0
+    },
+    {
+      "slug": "ki-inbox",
+      "title": "KI Inbox \u2014 Omnichannel AI",
+      "cat": "AI & Automation",
+      "cats": [
+        "ai-automation"
+      ],
+      "status": "In production",
+      "featured": true,
+      "cover": "assets/images/projects/ki-inbox/01-ki-inbox-hero.jpg",
+      "coverAlt": "KI Inbox omnichannel workspace screenshot",
+      "desc": "Customer communication automation across WhatsApp, Facebook and Instagram: unified inbox for 10+ business pages, real-time DM/comment sync, WhatsApp API templates and bulk sends, AI lead routing, catalog recommendations and instant lead logging into PostgreSQL.",
+      "tech": [
+        "Django",
+        "React",
+        "Meta Graph API",
+        "WhatsApp Business API",
+        "PostgreSQL",
+        "E2E Encryption"
+      ],
+      "screens": 1
+    },
+    {
+      "slug": "ai-analytics-dashboard",
+      "title": "AI-Powered Admin Analytics Dashboard",
+      "cat": "AI & Automation",
+      "cats": [
+        "ai-automation"
+      ],
+      "status": "In production",
+      "featured": false,
+      "cover": "assets/images/projects/ai-analytics/01-ai-dashboard-overview.jpg",
+      "coverAlt": "AI-powered admin analytics dashboard screenshot",
+      "desc": "Real-time intelligence layer over the communication system: calls, emails, lead pipeline, AI agent usage, SMS dispatch and database backup health \u2014 with the pipeline DATA \u2192 ANALYTICS \u2192 INSIGHTS \u2192 AUTOMATION \u2192 AI DECISIONS.",
+      "tech": [
+        "Django",
+        "Python",
+        "AI Agents",
+        "Analytics",
+        "Monitoring"
+      ],
+      "screens": 3
+    },
+    {
+      "slug": "excel-ai",
+      "title": "Excel AI Analytics",
+      "cat": "Analytics & BI",
+      "cats": [
+        "analytics-bi"
+      ],
+      "status": "Live (PythonAnywhere)",
+      "featured": false,
+      "cover": "assets/images/projects/excel-ai/cover.svg",
+      "coverAlt": "Illustrative cover for the Excel AI analytics tool",
+      "coverIllustration": true,
+      "desc": "Data analytics platform for CSV/Excel dataset cleaning, missing-value handling, custom visualizations, trend analysis and an AI-style plain-English querying workflow.",
+      "tech": [
+        "Python",
+        "Pandas",
+        "Data Visualization",
+        "PythonAnywhere"
+      ],
+      "screens": 0
+    },
+    {
+      "slug": "powerbi-dashboard",
+      "title": "Power BI Sales Dashboard",
+      "cat": "Analytics & BI",
+      "cats": [
+        "analytics-bi"
+      ],
+      "status": "Released (2024)",
+      "featured": false,
+      "cover": "assets/images/projects/salesdash/01-figma-dashboard-design.jpg",
+      "coverAlt": "Sales dashboard UI design concept (Figma)",
+      "desc": "Interactive sales analytics: date and category slicers (Furniture / Office Supplies / Technology), Sales\u2013Profit\u2013Quantity KPIs, country breakdowns and shipment filters, preceded by a full Figma UI design concept.",
+      "tech": [
+        "Power BI",
+        "Figma",
+        "DAX",
+        "Data Modeling"
+      ],
+      "screens": 1
+    },
+    {
+      "slug": "call-crm",
+      "title": "Enterprise Call CRM",
+      "cat": "Mobile & Hardware",
+      "cats": [
+        "mobile-hardware"
+      ],
+      "status": "In production",
+      "featured": true,
+      "cover": "assets/images/projects/call-crm/01-mobile-terminal.jpg",
+      "coverAlt": "Call CRM mobile field terminal screenshot",
+      "desc": "Field telemetry & sales tracking: mobile terminal with QR pairing, PIN lockdown, live battery/network telemetry (WiFi / Cellular / VoWiFi), background call-metric sync, log manager \u2014 plus a web side with recording playback and agent analytics.",
+      "tech": [
+        "Flutter",
+        "Django",
+        "REST APIs",
+        "Background Services",
+        "Android"
+      ],
+      "screens": 7
+    }
+  ],
+  "filters": [
+    {
+      "key": "all",
+      "label": "All"
+    },
+    {
+      "key": "erp-saas",
+      "label": "ERP & SaaS"
+    },
+    {
+      "key": "ai-automation",
+      "label": "AI & Automation"
+    },
+    {
+      "key": "web-apps",
+      "label": "Web Applications"
+    },
+    {
+      "key": "analytics-bi",
+      "label": "Analytics & BI"
+    },
+    {
+      "key": "mobile-hardware",
+      "label": "Mobile & Hardware"
+    }
+  ]
+}

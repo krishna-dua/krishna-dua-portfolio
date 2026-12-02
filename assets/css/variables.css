@@ -1,0 +1,62 @@
+/* ============================================================
+   Krishna Dua Portfolio — Design Tokens
+   Premium light theme · Manrope + DM Sans
+   ============================================================ */
+:root {
+  /* Color palette */
+  --bg: #F7F9FC;
+  --surface: #FFFFFF;
+  --surface-2: #F1F5FA;
+  --ink: #142238;
+  --ink-2: #33415C;
+  --muted: #62718A;
+  --primary: #2463EB;
+  --primary-dark: #1D4FD8;
+  --primary-soft: #E8EFFD;
+  --accent: #13B8C8;
+  --accent-soft: #E3F7FA;
+  --navy: #10284A;
+  --border: #E2E9F2;
+  --border-strong: #CBDAEC;
+  --success: #15803D;
+  --success-soft: #E7F6EC;
+  --warn: #B45309;
+  --warn-soft: #FDF3E3;
+  --shadow-sm: 0 1px 2px rgba(16, 40, 74, .06), 0 1px 6px rgba(16, 40, 74, .05);
+  --shadow-md: 0 6px 16px rgba(16, 40, 74, .08), 0 2px 6px rgba(16, 40, 74, .05);
+  --shadow-lg: 0 18px 44px rgba(16, 40, 74, .13), 0 4px 12px rgba(16, 40, 74, .07);
+  --shadow-ring: 0 0 0 1px var(--border);
+
+  /* Typography */
+  --font-head: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Fluid type scale */
+  --fs-hero: clamp(2.15rem, 5.2vw, 3.6rem);
+  --fs-h1: clamp(1.9rem, 4.2vw, 2.8rem);
+  --fs-h2: clamp(1.45rem, 3vw, 2.05rem);
+  --fs-h3: clamp(1.12rem, 2.2vw, 1.35rem);
+  --fs-body: clamp(.98rem, 1.6vw, 1.05rem);
+  --fs-small: .88rem;
+  --fs-tiny: .78rem;
+
+  /* Shape & rhythm */
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 24px;
+  --container: 1180px;
+  --container-narrow: 860px;
+  --section-y: clamp(56px, 9vw, 104px);
+  --gap: clamp(16px, 2.6vw, 28px);
+
+  /* Motion */
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --dur: .3s;
+  --dur-slow: .55s;
+
+  /* Layout helpers */
+  --header-h: 72px;
+  --z-nav: 100;
+  --z-float: 90;
+}
